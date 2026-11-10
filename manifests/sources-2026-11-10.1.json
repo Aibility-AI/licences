@@ -1,0 +1,24 @@
+{
+  "assets": [
+    {
+      "asset": "github.com-hanwen-go-fuse-v2__v2.12.1__a8cf72307d90__github.com-hanwen-go-fuse-v2-v2.12.1.zip",
+      "bytes": 453448,
+      "project": "github.com/hanwen/go-fuse/v2",
+      "sha256": "a8cf72307d90d28fc3835738d75d90a3850d166d0cebd92f302d17e1cb622359",
+      "source_url": "https://proxy.golang.org/github.com/hanwen/go-fuse/v2/@v/v2.12.1.zip",
+      "version": "v2.12.1"
+    },
+    {
+      "asset": "golang.org-x-sync__v0.10.0__94ea75ea625e__golang.org-x-sync-v0.10.0.zip",
+      "bytes": 26934,
+      "project": "golang.org/x/sync",
+      "sha256": "94ea75ea625ecb8d81ab473a2d7e03433e63083768cd27d48a03f8c1c9da3d8d",
+      "source_url": "https://proxy.golang.org/golang.org/x/sync/@v/v0.10.0.zip",
+      "version": "v0.10.0"
+    }
+  ],
+  "published_at": "2026-11-10T23:41:40Z",
+  "repository": "Aibility-AI/licences",
+  "schema": 1,
+  "source_release": "sources-2026-11-10.1"
+}
