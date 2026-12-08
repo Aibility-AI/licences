@@ -1,0 +1,24 @@
+{
+  "assets": [
+    {
+      "asset": "golang.org-x-sync__v0.20.0__7179d4d68800__golang.org-x-sync-v0.20.0.zip",
+      "bytes": 25681,
+      "project": "golang.org/x/sync",
+      "sha256": "7179d4d68800f6fdcadb9d4bbf11cbb5df9b40360c89305c203fe20723cbd375",
+      "source_url": "https://proxy.golang.org/golang.org/x/sync/@v/v0.20.0.zip",
+      "version": "v0.20.0"
+    },
+    {
+      "asset": "golang.org-x-sys__v0.41.0__c48084c62177__golang.org-x-sys-v0.41.0.zip",
+      "bytes": 2005850,
+      "project": "golang.org/x/sys",
+      "sha256": "c48084c62177045c1091e3cab99aa03ebb003027435ca8bd36bb851340480a40",
+      "source_url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.41.0.zip",
+      "version": "v0.41.0"
+    }
+  ],
+  "published_at": "2026-12-08T12:07:35Z",
+  "repository": "Aibility-AI/licences",
+  "schema": 1,
+  "source_release": "sources-2026-12-08.1"
+}
