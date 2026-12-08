@@ -1,0 +1,104 @@
+{
+  "assets": [
+    {
+      "asset": "pcre2__10.42-4ubuntu2.1__29c5cb6ff392__pcre2_10.42-4ubuntu2.1.diff.gz",
+      "bytes": 8431,
+      "project": "pcre2",
+      "sha256": "29c5cb6ff392544bf48bd3ec2a98aa0da5297457fa4f4199a1c392ec3d41f19c",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pcre2/10.42-4ubuntu2.1/pcre2_10.42-4ubuntu2.1.diff.gz",
+      "version": "10.42-4ubuntu2.1"
+    },
+    {
+      "asset": "pcre2__10.42-4ubuntu2.1__6272177be186__pcre2_10.42-4ubuntu2.1.dsc",
+      "bytes": 2277,
+      "project": "pcre2",
+      "sha256": "6272177be186d6f8ad16b668bb508b2e07645e05b5b8402d446492cb6d18104e",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pcre2/10.42-4ubuntu2.1/pcre2_10.42-4ubuntu2.1.dsc",
+      "version": "10.42-4ubuntu2.1"
+    },
+    {
+      "asset": "pcre2__10.42-4ubuntu2.1__c33b418e3b93__pcre2_10.42.orig.tar.gz",
+      "bytes": 2397194,
+      "project": "pcre2",
+      "sha256": "c33b418e3b936ee3153de2c61cc638e7e4fe3156022a5c77d0711bcbb9d64f1f",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pcre2/10.42-4ubuntu2.1/pcre2_10.42.orig.tar.gz",
+      "version": "10.42-4ubuntu2.1"
+    },
+    {
+      "asset": "pcre2__10.46-1-deb13u1__b1e614d7d31b__pcre2_10.46-1-deb13u1.diff.gz",
+      "bytes": 8729,
+      "project": "pcre2",
+      "sha256": "b1e614d7d31b26314754c563079b6e8400e50fe7a35d21cc0945f41c45965c45",
+      "source_url": "https://snapshot.debian.org/file/73a5b15c4204a8788040848fb85faf37f3017fc7",
+      "version": "10.46-1~deb13u1"
+    },
+    {
+      "asset": "pcre2__10.46-1-deb13u1__15fd556b0182__pcre2_10.46-1-deb13u1.dsc",
+      "bytes": 2377,
+      "project": "pcre2",
+      "sha256": "15fd556b0182dac4decee5408ab4908654bb6a7f2002774a46e908c1ec7937b8",
+      "source_url": "https://snapshot.debian.org/file/70d60f3aaff0248e6a87f836a5fac291e0d57536",
+      "version": "10.46-1~deb13u1"
+    },
+    {
+      "asset": "pcre2__10.46-1-deb13u1__8d28d7f2c3b9__pcre2_10.46.orig.tar.gz",
+      "bytes": 2718545,
+      "project": "pcre2",
+      "sha256": "8d28d7f2c3b970c3a4bf3776bcbb5adfc923183ce74bc8df1ebaad8c1985bd07",
+      "source_url": "https://snapshot.debian.org/file/6858f0eb287c8285f53a038c8a95dc43ba51c653",
+      "version": "10.46-1~deb13u1"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg+really1.3.1-1__9ed525955ce9__zlib_1.3.dfsg+really1.3.1-1.debian.tar.xz",
+      "bytes": 16576,
+      "project": "zlib",
+      "sha256": "9ed525955ce9fb0c1b39be8ff98f73450dbfc6305a9a27e6149c8972d38a0a9e",
+      "source_url": "https://snapshot.debian.org/file/8b454f72def33b4a329489b8dcb2568ba0ccac69",
+      "version": "1:1.3.dfsg+really1.3.1-1"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg+really1.3.1-1__ede2791e29c1__zlib_1.3.dfsg+really1.3.1-1.dsc",
+      "bytes": 2637,
+      "project": "zlib",
+      "sha256": "ede2791e29c1d3b422f9208bdd7edf040c20445ea1e7453a72037576e64fa197",
+      "source_url": "https://snapshot.debian.org/file/f1d41173a0d8586644be4a5b9ee6185a794a767c",
+      "version": "1:1.3.dfsg+really1.3.1-1"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg+really1.3.1-1__60dd315c07f6__zlib_1.3.dfsg+really1.3.1.orig.tar.gz",
+      "bytes": 1325737,
+      "project": "zlib",
+      "sha256": "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb",
+      "source_url": "https://snapshot.debian.org/file/3b19b81105d3436095134a648c521b678905eaac",
+      "version": "1:1.3.dfsg+really1.3.1-1"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg-3.1ubuntu2.2__de1c2d532ecb__zlib_1.3.dfsg-3.1ubuntu2.2.debian.tar.xz",
+      "bytes": 61316,
+      "project": "zlib",
+      "sha256": "de1c2d532ecb7caf99ccb905fb03c37fe0c8117fbdc79d05be4474b71e6398c2",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/zlib/1:1.3.dfsg-3.1ubuntu2.2/zlib_1.3.dfsg-3.1ubuntu2.2.debian.tar.xz",
+      "version": "1:1.3.dfsg-3.1ubuntu2.2"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg-3.1ubuntu2.2__56a7cd029863__zlib_1.3.dfsg-3.1ubuntu2.2.dsc",
+      "bytes": 2987,
+      "project": "zlib",
+      "sha256": "56a7cd029863cbddafce831e4e63cccfa84017f93617929cb7c02f80bb5a122a",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/zlib/1:1.3.dfsg-3.1ubuntu2.2/zlib_1.3.dfsg-3.1ubuntu2.2.dsc",
+      "version": "1:1.3.dfsg-3.1ubuntu2.2"
+    },
+    {
+      "asset": "zlib__1-1.3.dfsg-3.1ubuntu2.2__5eea0322c1c2__zlib_1.3.dfsg.orig.tar.xz",
+      "bytes": 1128572,
+      "project": "zlib",
+      "sha256": "5eea0322c1c21c75cad3b607ac1c43ff5c71e014b8ac4a34300b5e2b80d02e70",
+      "source_url": "https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/zlib/1:1.3.dfsg-3.1ubuntu2.2/zlib_1.3.dfsg.orig.tar.xz",
+      "version": "1:1.3.dfsg-3.1ubuntu2.2"
+    }
+  ],
+  "published_at": "2026-12-08T14:27:53Z",
+  "repository": "Aibility-AI/licences",
+  "schema": 1,
+  "source_release": "sources-2026-12-08.2"
+}
