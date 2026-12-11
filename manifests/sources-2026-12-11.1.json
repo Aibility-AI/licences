@@ -1,0 +1,72 @@
+{
+  "assets": [
+    {
+      "asset": "github.com-dustin-go-humanize__v1.1.0__b87af6613bff__github.com-dustin-go-humanize-v1.1.0.zip",
+      "bytes": 37052,
+      "project": "github.com/dustin/go-humanize",
+      "sha256": "b87af6613bff30e9b4f7e7b8e740eabcd921dee3bf0bda563af2278e1be9aaed",
+      "source_url": "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.1.0.zip",
+      "version": "v1.1.0"
+    },
+    {
+      "asset": "github.com-remyoudompheng-bigfft__v0.0.0-20230129092748-24d4a6f8daec__9be16c32c384__github.com-remyoudompheng-bigfft-v0.0.0-20230129092748-24d4a6f8daec.zip",
+      "bytes": 20779,
+      "project": "github.com/remyoudompheng/bigfft",
+      "sha256": "9be16c32c384d55d0f7bd7b03f1ff1e9a4e4b91b000f0aa87a567a01b9b82398",
+      "source_url": "https://proxy.golang.org/github.com/remyoudompheng/bigfft/@v/v0.0.0-20230129092748-24d4a6f8daec.zip",
+      "version": "v0.0.0-20230129092748-24d4a6f8daec"
+    },
+    {
+      "asset": "golang.org-x-sync__v0.24.0__ca3fcf3ea825__golang.org-x-sync-v0.24.0.zip",
+      "bytes": 26232,
+      "project": "golang.org/x/sync",
+      "sha256": "ca3fcf3ea8259e75891f7947e1a816a5b89402c542d45d8bbbd9e061b0c58019",
+      "source_url": "https://proxy.golang.org/golang.org/x/sync/@v/v0.24.0.zip",
+      "version": "v0.24.0"
+    },
+    {
+      "asset": "golang.org-x-sys__v0.49.0__e73a06591ca0__golang.org-x-sys-v0.49.0.zip",
+      "bytes": 2115196,
+      "project": "golang.org/x/sys",
+      "sha256": "e73a06591ca0d7016ce3ccb45c36a8ed7128468aecc1a357f94d815c760c6b31",
+      "source_url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.49.0.zip",
+      "version": "v0.49.0"
+    },
+    {
+      "asset": "modernc.org-libc__v1.80.1__da474a136d58__modernc.org-libc-v1.80.1.zip",
+      "bytes": 19000604,
+      "project": "modernc.org/libc",
+      "sha256": "da474a136d581c8ed7c08a9acd54c57ebb803d2b219df7d25f9ff5d879d5df1a",
+      "source_url": "https://proxy.golang.org/modernc.org/libc/@v/v1.80.1.zip",
+      "version": "v1.80.1"
+    },
+    {
+      "asset": "modernc.org-mathutil__v1.7.1__5be0da18eb55__modernc.org-mathutil-v1.7.1.zip",
+      "bytes": 133068,
+      "project": "modernc.org/mathutil",
+      "sha256": "5be0da18eb557a1198bfe370e37022f2dbdb9cdc5d63130fc8e8330ab240bd2e",
+      "source_url": "https://proxy.golang.org/modernc.org/mathutil/@v/v1.7.1.zip",
+      "version": "v1.7.1"
+    },
+    {
+      "asset": "modernc.org-memory__v1.12.1__e25588f100d9__modernc.org-memory-v1.12.1.zip",
+      "bytes": 44915,
+      "project": "modernc.org/memory",
+      "sha256": "e25588f100d976fb75ff91edb8b4ea6ed837d67ff5aa5d42e6a8893fb30790ac",
+      "source_url": "https://proxy.golang.org/modernc.org/memory/@v/v1.12.1.zip",
+      "version": "v1.12.1"
+    },
+    {
+      "asset": "modernc.org-sqlite__v1.64.0__e4282843c40e__modernc.org-sqlite-v1.64.0.zip",
+      "bytes": 24425835,
+      "project": "modernc.org/sqlite",
+      "sha256": "e4282843c40e753043c82622895df335e163bdf053642f47f4847f25c5f5ea3f",
+      "source_url": "https://proxy.golang.org/modernc.org/sqlite/@v/v1.64.0.zip",
+      "version": "v1.64.0"
+    }
+  ],
+  "published_at": "2026-12-11T05:35:20Z",
+  "repository": "Aibility-AI/licences",
+  "schema": 1,
+  "source_release": "sources-2026-12-11.1"
+}
